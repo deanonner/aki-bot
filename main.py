@@ -23,7 +23,7 @@ class OrderStates(StatesGroup):
 
 # --- БАЗА ДАННЫХ ---
 # ВАЖНО: Если льёшь на хостинг (Amvera), замени везде "aki_stars.db" на "/data/aki_stars.db"
-DB_PATH = "/data/aki_stars.db" 
+DB_PATH = "aki_stars.db" 
 
 def init_db():
     conn = sqlite3.connect(DB_PATH)
