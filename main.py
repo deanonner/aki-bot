@@ -1,4 +1,7 @@
 import asyncio
+import os
+import sys
+import subprocess
 import sqlite3
 import logging
 from aiogram import Bot, Dispatcher, types, F
