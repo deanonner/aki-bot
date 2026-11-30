@@ -1,1 +1,3 @@
-worker: python main.py 
+release: pip install -r
+requirements.txt
+worker: python main.py
